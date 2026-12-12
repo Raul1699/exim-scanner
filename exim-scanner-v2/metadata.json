@@ -1,0 +1,6 @@
+{
+  "name": "Exim Scanner",
+  "description": "Mobile-first visiting card and logistics document scanner that extracts details with Gemini and saves them to Google Sheets and Google Drive.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
